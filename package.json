@@ -5,7 +5,7 @@
   "main": "_sass/styles.scss",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "css-build": "node-sass --omit-source-map-url _sass/styles.scss _css/styles.css",
+    "css-build": "sass --no-source-map _sass/styles.scss _css/styles.css",
     "css-watch": "npm run css-build -- --watch",
     "start": "npm run css-watch"
   },
@@ -21,6 +21,6 @@
   "homepage": "https://jso.dev",
   "devDependencies": {
     "bulma": "^0.9.3",
-    "node-sass": "^7.0.1"
+    "sass": "^1.80.0"
   }
 }
