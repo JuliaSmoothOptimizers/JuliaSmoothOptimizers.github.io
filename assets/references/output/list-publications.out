@@ -18,7 +18,7 @@
 ### Articles (29)
 - ~~~
 <button data-clipboard-text="@article{Migot2024,
- author        = {Migot, Tangi and Orban, Dominique and Siqueira, Abel  S.},
+ author        = {Migot, Tangi and Orban, Dominique and Siqueira, Abel S.},
  publisher     = {The Open Journal},
  volume        = {6},
  doi           = {10.21105/jcon.00161},
@@ -119,7 +119,7 @@
 <button data-clipboard-text="@article{DeMarchi2023,
  number        = {2},
  title         = {Regularized Interior Point Methods for Constrained Optimization and Control},
- author        = {Marchi, A.  De},
+ author        = {Marchi, A. De},
  journal       = {IFAC-PapersOnLine},
  volume        = {56},
  doi           = {10.1016/j.ifacol.2023.10.1747},
