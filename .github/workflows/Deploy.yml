@@ -11,6 +11,11 @@ on:
   schedule:
     - cron: 0 0 * * 0
 
+# Explicit, because Dependabot PRs get a read-only token unless the workflow asks for write.
+permissions:
+  contents: write # push gh-pages and gh-preview
+  pull-requests: write # preview comment on the PR
+
 jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
@@ -83,4 +88,4 @@ jobs:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           script: |
             const { issue: { number: issue_number }, repo: { owner, repo }  } = context;
-            github.issues.createComment({ issue_number, owner, repo, body: 'Once the build has completed, you can preview your PR at this URL: https://jso-preview.netlify.app/previews/PR${{ github.event.number }}/' });
+            await github.rest.issues.createComment({ issue_number, owner, repo, body: 'Once the build has completed, you can preview your PR at this URL: https://jso-preview.netlify.app/previews/PR${{ github.event.number }}/' });
